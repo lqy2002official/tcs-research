@@ -1,7 +1,10 @@
 # Theory of computing research drafts
 
-**Version 1 · 11 manuscripts · 97 pages**  
-These unsigned drafts have not been peer reviewed. Each paper includes its proofs, references and a disclosure of substantive AI assistance. The results are offered for scrutiny. Priority and originality have not been independently established.
+**Qingyuan Li**
+
+Version 1.1 · 11 manuscripts · 97 pages
+
+These drafts have not been peer reviewed. Each paper includes its proofs, references and a disclosure of substantive AI assistance. The results are offered for scrutiny. Priority and originality have not been independently established.
 
 | Manuscript | Main question | Pages |
 | --- | --- | ---: |
@@ -19,6 +22,8 @@ These unsigned drafts have not been peer reviewed. Each paper includes its proof
 
 ## Verify this version
 
-The [v1 release](https://github.com/lqy2002official/tcs-research/releases/tag/v1) records the public release time and fixes the PDF files for this version. The release time establishes when this snapshot was public. It does not establish when a result was first discovered.
+The [original v1 release](https://github.com/lqy2002official/tcs-research/releases/tag/v1) preserves the unsigned manuscripts. Version 1.1 adds the author name to each title page and PDF metadata and updates the version number. The body of each manuscript is unchanged.
+
+The [v1.1 release](https://github.com/lqy2002official/tcs-research/releases/tag/v1.1) records the public release time and fixes the PDF files for this version. The release time establishes when this snapshot was public. It does not establish when a result was first discovered.
 
 Download the PDFs and [SHA256SUMS](SHA256SUMS) into one directory and run `sha256sum -c SHA256SUMS`. On Windows, compare the output of `Get-FileHash -Algorithm SHA256 *.pdf` with the same manifest. The checksums cover the exact published PDFs. The standalone scripts for illustrative experiments are outside this manuscript archive.
