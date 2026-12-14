@@ -2,9 +2,38 @@
 
 **Qingyuan Li**
 
-Version 1.1 · 11 manuscripts · 97 pages
+Version 2 · 21 manuscripts · 193 pages
 
-These drafts have not been peer reviewed. Each paper includes its proofs, references and a disclosure of substantive AI assistance. The results are offered for scrutiny. Priority and originality have not been independently established.
+These research drafts have not been peer reviewed. Each manuscript discloses substantive AI assistance. The mathematical arguments and computational certificates are open for examination. Neither originality nor priority has been independently established.
+
+## New in version 2
+
+Ten manuscripts · 96 pages
+
+| Manuscript | Main result | Pages |
+| --- | --- | ---: |
+| [Dynamic Approximation Schemes for Weighted Interval Cover and Hitting Set](dynamic-interval-schemes.pdf) | Deterministic fully dynamic approximation schemes for weighted interval cover and hitting set with unrestricted nonnegative prices. | 12 |
+| [A 23/24 Maximin Share Guarantee for Three Agents and Sharp Ten-Item Bounds](three-agent-goods.pdf) | A computer-assisted 23/24 guarantee for arbitrary additive goods and sharp bounds of 39/40 for goods and 44/43 for chores with up to ten items. | 12 |
+| [A 24/23 Minimax Share Guarantee for Three Agents Dividing Chores](three-agent-chores-enhanced.pdf) | A 24/23 guarantee for three agents with additive costs and a sharp 21/20 limit for allocating whole intersections of two minimax partitions. | 8 |
+| [Maximin Share Guarantees for Four Agents with Two or Three Valuation Types](four-agent-shares.pdf) | A 12/13 guarantee when two agents share a maximin partition, and a sharp 20/21 bound for two valuation types and up to twelve goods. | 8 |
+| [Coordinated Disposal for Online Matching on Forests](coordinated-forest-matching.pdf) | A randomized guarantee of 8 − 3√6 for unweighted matching with free disposal under arbitrary forest edge arrivals. | 10 |
+| [Six Schedules Suffice for Online Matching with Reuse after Three Slots](three-slot-reuse.pdf) | An optimal expected ratio of 13/18 for unweighted matching with reuse after three slots and sharp bounds for uniform and nonuniform seeds. | 13 |
+| [Processing Times and the Width of Optimal Prefix Bands for Weighted Tardy Jobs](processing-time-support.pdf) | Bounds on optimal prefix discrepancies from the processing times and an exact two-machine load imbalance formula when unit jobs are allowed. | 9 |
+| [Sharp Prefix Balance on Identical Machines and Algorithms for Weighted Tardy Jobs](parallel-prefix-balance.pdf) | Sharp simultaneous load balance at every prefix and exact algorithms for weighted tardy jobs on identical machines. | 8 |
+| [Counting Solvable Subset Sum Instances with One Scheduling Query](counting-by-scheduling.pdf) | One optimum scheduling value recovers the number of solvable Subset Sum instances in a batch. | 9 |
+| [The Maximum Positive Sum of a Minimal Zero-Sum Sequence in an Integer Interval](interval-zero-sums.pdf) | The maximum positive sum of a minimal zero-sum sequence in an asymmetric integer interval, including all equality cases. | 7 |
+
+The interval paper covers two optimization problems. The two parallel scheduling papers address different questions, one on algorithms and the other on reductions. The matching guarantees refer to the specific arrival, information and reuse assumptions in each manuscript.
+
+### Checking computer-assisted proofs
+
+The three new fair division papers contain ZIP attachments with proof data and Python checkers. Download the original PDF and use its attachments panel or `pdfdetach -list file.pdf` and `pdfdetach -saveall file.pdf`. Extract each archive in a separate directory. Inspect its contents before running any code. Follow the verification instructions in the paper and keep Python assertions enabled.
+
+The 23/24 theorem for general goods and its simpler 22/23 variant rely on Z3 for linear real arithmetic. Their attachment includes the full input generators, with a separate standard-library checker for the ten-item certificates. The three-slot reuse paper prints its complete verifier on the last three pages. The preceding page explains how to extract the program and reproduce the six uniform-seed checks. These finite checks are part of the proofs.
+
+## Earlier manuscripts
+
+The following eleven files are byte-for-byte identical to the [v1.1 snapshot bearing the author name](https://github.com/lqy2002official/tcs-research/releases/tag/v1.1).
 
 | Manuscript | Main question | Pages |
 | --- | --- | ---: |
@@ -20,10 +49,10 @@ These drafts have not been peer reviewed. Each paper includes its proofs, refere
 | [Moving Vacancies in Online Matching with Two Choices](two-choice-reassignment.pdf) | How many clients can be served with a fixed reassignment budget per arrival? | 8 |
 | [Exact Loss Tails for Online Matching with One-Step Resource Blocking](reusable-resources.pdf) | How large can the probability of a given loss be when a resource becomes reusable? | 9 |
 
-## Verify this version
+## Version history and file integrity
 
-The [original v1 release](https://github.com/lqy2002official/tcs-research/releases/tag/v1) preserves the unsigned manuscripts. Version 1.1 adds the author name to each title page and PDF metadata and updates the version number. The body of each manuscript is unchanged.
+The [original v1 release](https://github.com/lqy2002official/tcs-research/releases/tag/v1) preserves the unsigned manuscripts. Version 1.1 added the author name to the title pages and PDF metadata and updated the version number. The body of each manuscript was unchanged.
 
-The [v1.1 release](https://github.com/lqy2002official/tcs-research/releases/tag/v1.1) records the public release time and fixes the PDF files for this version. The release time establishes when this snapshot was public. It does not establish when a result was first discovered.
+See the [release history](https://github.com/lqy2002official/tcs-research/releases) for the public timestamp of each snapshot. A release documents when those files were publicly available. It does not establish a date of discovery.
 
-Download the PDFs and [SHA256SUMS](SHA256SUMS) into one directory and run `sha256sum -c SHA256SUMS`. On Windows, compare the output of `Get-FileHash -Algorithm SHA256 *.pdf` with the same manifest. The checksums cover the exact published PDFs. The standalone scripts for illustrative experiments are outside this manuscript archive.
+Download all PDFs and [SHA256SUMS](SHA256SUMS) from the same version into one directory. Run `sha256sum -c SHA256SUMS` or compare the output of `Get-FileHash -Algorithm SHA256 *.pdf` on Windows. The checksums cover the original PDFs, including any embedded proof data. Local working notes and exploratory experiments are outside this archive.
